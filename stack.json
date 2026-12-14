@@ -1,12 +1,11 @@
 {
   "version": 5,
-  "prev": "a715bd68c15d95cad69b6c214d48bb1fb5e281cd",
-  "head": "0393fc9d32b7b93f6cf6735e6ef27523bf84c479",
+  "prev": "54a930c48c73d99addea0257a5d46c723dd6f00e",
+  "head": "91720ef67bbb842d94f04cb698ef940906719356",
   "applied": [
     "nosystem",
     "gccbug-newxx",
-    "cxx26",
-    "refresh-temp"
+    "cxx26"
   ],
   "unapplied": [],
   "hidden": [
@@ -20,10 +19,7 @@
       "oid": "6ed689db05367b99f82913eebf56885f27e01db3"
     },
     "cxx26": {
-      "oid": "5f0d61a2a960b914df2069612b37004483377630"
-    },
-    "refresh-temp": {
-      "oid": "0393fc9d32b7b93f6cf6735e6ef27523bf84c479"
+      "oid": "91720ef67bbb842d94f04cb698ef940906719356"
     },
     "ci": {
       "oid": "14def57c591d232d9a128b7df12be2eff022573a"
