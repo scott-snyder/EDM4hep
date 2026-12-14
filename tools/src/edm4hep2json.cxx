@@ -113,7 +113,11 @@ int main(int argc, char** argv) {
   }
 
   if (outFilePath.empty()) {
+#if __cplusplus >= 202600
+    std::string outFileStr = inFilePath.stem().native_encoded_string();
+#else
     std::string outFileStr = inFilePath.stem().string();
+#endif
     if (outFileStr.find(".edm4hep") != std::string::npos) {
       outFileStr = outFileStr.erase(outFileStr.find(".edm4hep"), 8);
     }
